@@ -25,11 +25,11 @@
   h1 { font-family: Italiana, serif; font-weight: 400; font-size: clamp(28px, 5vw, 52px); line-height: 1.08; margin: 0; text-transform: uppercase; letter-spacing: .02em; }
   h1 em { display: block; font-style: normal; color: var(--sunset); font-size: .62em; margin-top: 6px; }
   main { width: min(1200px, 100% - 40px); flex: 1; display: flex; align-items: flex-start; justify-content: center; padding-bottom: 28px; }
-  video { display: block; width: 100%; max-height: calc(100vh - 230px); aspect-ratio: 16 / 10; background: #000; border-radius: 14px; border: 1px solid #2c2547; box-shadow: 0 24px 60px rgba(0,0,0,.55); }
+  video { display: block; width: min(100%, calc((100vh - 230px) * 1.6)); min-width: min(100%, 560px); height: auto; aspect-ratio: 16 / 10; margin: 0 auto; background: #000; border-radius: 14px; border: 1px solid #2c2547; box-shadow: 0 24px 60px rgba(0,0,0,.55); }
   footer { padding: 0 20px 30px; }
   footer a { color: var(--amber); font-size: 13px; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; }
   footer a:hover { text-decoration: underline; }
-  @media (max-width: 600px) { header { padding: 26px 16px 16px; } main { width: calc(100% - 24px); } video { border-radius: 10px; max-height: none; } }
+  @media (max-width: 600px) { header { padding: 26px 16px 16px; } main { width: calc(100% - 24px); } video { border-radius: 10px; width: 100%; min-width: 0; } }
 </style>
 </head>
 <body>
